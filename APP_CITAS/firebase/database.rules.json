@@ -1,0 +1,14 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "rooms": {
+      "$matchId": {
+        "messages": {
+          ".read": "auth != null && auth.token.lumbre_match === $matchId && auth.token.lumbre_until > now && root.child('rooms').child($matchId).child('members').child(auth.uid).val() === true",
+          ".write": false
+        }
+      }
+    }
+  }
+}

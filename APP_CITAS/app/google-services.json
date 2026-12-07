@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "418554980488",
+    "firebase_url": "https://lumbre-b1003-default-rtdb.firebaseio.com",
+    "project_id": "lumbre-b1003",
+    "storage_bucket": "lumbre-b1003.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:418554980488:android:fed22b8f06800e2d9e573d",
+        "android_client_info": {
+          "package_name": "pe.lumbre.citas"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "418554980488-dubnvmt2jab8m8l4vu9m9k4evvqvp4h6.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "pe.lumbre.citas",
+            "certificate_hash": "4b9d89211b7b7345fe6852a233997b9ab5118d0d"
+          }
+        },
+        {
+          "client_id": "418554980488-vn0oam7isqjgrdls7c3i56fbu0rh84bi.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVEVo0WQy83T22nuaqg33l1ju2u7DCCWQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "418554980488-vn0oam7isqjgrdls7c3i56fbu0rh84bi.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

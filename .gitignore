@@ -1,0 +1,27 @@
+# Metadatos Git
+APP_CITAS/.git/
+BACKEND_POS/.git/
+BD_CITAS/.git/
+
+# Archivos privados
+.env
+.env.*
+!.env.example
+**/.secrets/
+**/local.properties
+
+# Archivos temporales
+**/.venv/
+**/__pycache__/
+**/.pytest_cache/
+**/.gradle/
+**/.idea/
+**/.tools/
+**/build/
+**/dist/
+**/*.log
+
+# Datos y respaldos
+BACKEND_POS/.media/
+BD_CITAS/respaldos/
+*_BACKUP_*/

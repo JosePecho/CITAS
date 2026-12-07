@@ -1,0 +1,5 @@
+simulation: google-auth
+routing: path
+mocks:
+  - routeKey: firebase-certs
+    path: ../mocks/firebase-certs/default.js

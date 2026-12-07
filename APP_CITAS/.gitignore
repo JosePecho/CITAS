@@ -1,0 +1,35 @@
+
+.gradle/
+.kotlin/
+.idea/
+**/build/
+local.properties
+.tools/
+*.iml
+
+# Claves y certificados
+*.jks
+*.keystore
+*.pem
+*.p12
+*.key
+*service-account*.json
+*firebase-adminsdk*.json
+
+# Configuración local y secretos
+.env
+.env.*
+!.env.example
+secrets/
+.secrets/
+
+# Datos y registros locales
+data/build/
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
